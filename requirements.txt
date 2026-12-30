@@ -1,0 +1,2 @@
+# Core Pydantic learning
+pydantic>=2.13,<3.0
