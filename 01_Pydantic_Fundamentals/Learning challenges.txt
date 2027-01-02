@@ -1,0 +1,10 @@
+Step 3 – Learning challenges
+Ask viewers to complete these additional experiments:
+Challenge	What to try
+1	Change age to 17.
+2	"Change age to ""thirty""."
+3	"Change policy number to ""AB""."
+4	Change premium to 0.
+5	Change premium to -1000.
+6	"Enter age as ""28"" and check its resulting type."
+These experiments help learners understand the validation rules rather than just copy code.

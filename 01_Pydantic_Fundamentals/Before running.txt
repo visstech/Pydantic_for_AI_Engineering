@@ -1,0 +1,12 @@
+Make sure Pydantic is installed in the Python environment:
+</> powershell
+pip install "pydantic>=2.13,<3.0"
+
+Run:
+</> powershell
+python main.py
+
+
+Once the main demonstration works, run:
+</> powershell
+python practice.py
